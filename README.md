@@ -1,5 +1,5 @@
 # Hospital Laundry Management System (HLMS)
-**Developed By:** Seelam Manjunath Reddy and Karthikeyan H N
+**Developed By:** Karthikeyan H N
 **Status:** Phase 1 & 2 Completed (Software-First Handoff)
 
 A robust, full-stack Hospital Laundry Management ecosystem designed to eliminate human error, digitalize audit logs, and perfectly track the hospital linen lifecycle. This project has been engineered to perfectly simulate enterprise IoT RFID functionality without the upfront hardware cost, serving as a turnkey digital foundation for Phase 3 physical deployment.
